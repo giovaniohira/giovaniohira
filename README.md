@@ -1,9 +1,5 @@
 <br clear="both">
 
-<div align="center">
-  <img height="480" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODQ0MzlqZnNqYjY5bGpjY2E5NWRkc3V1dThhbXRtbDF3aGhjaWIxZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HLGy7NvAUtzYuWxKVn/giphy.gif"/>
-</div>
-
 ###
 
 <h1 align="left">whoami /></h1>
