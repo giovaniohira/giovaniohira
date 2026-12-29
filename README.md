@@ -13,9 +13,9 @@ Full stack engineer in Curitiba, Brazil. I build MVPs for the new business team 
 
 <a href="https://vencedital.com.br"><img src="assets/vencedital.png" width="100%" alt="Vencedital landing page"></a>
 
-Brazilian public tenders are published on one government portal, far more than a small company can read by hand. Vencedital reads that portal every day, emails each company the tenders that match its business at 7 am, and uses Claude to turn the tender PDF into deadlines, required documents and red flags.
+Brazilian public tenders are published on one government portal, far more than a small company can read by hand. Vencedital reads that portal every day, emails each company the tenders that match its business at 7 am, and uses AI to turn the tender PDF into deadlines, required documents and red flags.
 
-`Next.js 16` `PostgreSQL full-text search` `Claude API` `Docker` `GitHub Actions`
+`Next.js 16` `PostgreSQL full-text search` `Docker` `GitHub Actions`
 
 **[Open the app](https://vencedital.com.br)** · [Read the code](https://github.com/giovaniohira/radar-licitacoes)
 
@@ -40,8 +40,8 @@ Scan the QR code on a grocery receipt to see what you spend, what got more expen
 </tr>
 </table>
 
-- **[Algo Client](https://github.com/giovaniohira/algo-client)**: a desktop LeetCode client with a local index of 3,000+ problems and drafts that survive a restart. `Electron` `React 19`
-- **[google-maps-routes-api-wrapper](https://github.com/giovaniohira/google-maps-routes-api-wrapper)**: a typed client for the Google Maps Routes API with caching, retries and rate limiting, [on npm](https://www.npmjs.com/package/google-maps-routes-api-wrapper). `TypeScript` `Zod`
+- **[Algo Client](https://github.com/giovaniohira/algo-client)**: a desktop LeetCode client with a local index of 4,000+ problems and drafts that survive a restart. `Electron` `React 19`
+- **[google-maps-routes-api-wrapper](https://github.com/giovaniohira/google-maps-routes-api-wrapper)**: a typed Google Maps client for routes and distances, with caching, retries and rate limiting, [on npm](https://www.npmjs.com/package/google-maps-routes-api-wrapper). `TypeScript` `Zod`
 - **[Vault](https://github.com/giovaniohira/vault)**: a password and 2FA manager that encrypts in the browser with AES-256-GCM. `Next.js` `Express` `Prisma`
 
 ## Built because I wanted it
